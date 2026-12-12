@@ -25,7 +25,7 @@ dependents: lmctl-ai/lmaudio, lmctl-ai/lmhtml, lmctl-ai/lmimg, lmctl-ai/lmphysic
 - Keep README image links and example file names in sync; do not rename examples without updating the README.
 - Licences: README, docs, images and examples are MIT (`LICENSE-examples`); binaries use `LICENSE`.
 - Do not edit CI unless asked. Never commit secrets.
-- This repo is small (about 95 files), so there is no `durable-memory/`; see `docs/LLM_GUIDE.md` and the README.
+- Start with [durable-memory/index.md](durable-memory/index.md), then open the chapters relevant to your task.
 
 ## Check
 
