@@ -2,6 +2,16 @@
 
 lmdraw is a scripted 2D diagram host for lmscript (PNG output, or numbered frames for GIFs). This repository is the public face only: README, docs, images, and `examples/*.lms`. Implementation source is private (`lmctlhq/lmdraw`); binaries are released from there.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmdraw
+depends_on: lmctl-ai/lmctl
+docs_for: lmctlhq/lmdraw
+dependents: lmctl-ai/lmaudio, lmctl-ai/lmhtml, lmctl-ai/lmimg, lmctl-ai/lmphysics, lmctl-ai/lmplot, lmctl-ai/lmspace, lmctl-ai/lmtorch, lmctlhq/lmaudio, lmctlhq/lmimg
+```
+
+
 ## Layout
 
 - `README.md`: gallery and usage; the gallery commands point at `examples/`.
