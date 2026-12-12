@@ -2,7 +2,9 @@
 
 Use Node.js 24 and the published lmctl toolchain for the public examples. The [public workflow](../.github/workflows/public-ci.yml) specifies the compiler pin and runs the README and example checks.
 
-From the repository root, the following command passed for every `.lms` file under `examples/` with the installed compiler.
+`lmscript --check` needs lmdraw's host schema in the local cache. On a fresh machine, first run one example for real, which downloads the host and discovers the schema: `lmscript examples/hohmann-transfer.lms` (writes `images/hohmann-transfer.png`). CI installs released hosts first with `scripts/install-hosts.sh`.
+
+With that cache present, the following command passed for every `.lms` file under `examples/` with the installed compiler.
 
 ```bash
 lmscript --check examples/hohmann-transfer.lms
